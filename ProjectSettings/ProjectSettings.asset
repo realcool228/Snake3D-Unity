@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 28
+  productGUID: 99ab56dc63174894b64a298eda31c506
+  companyName: Orchard
+  productName: Snake3D
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  fullScreenMode: 3
+  resizableWindow: 1
+  activeInputHandler: 0
+  bundleVersion: 1.0
